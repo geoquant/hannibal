@@ -1,0 +1,30 @@
+[
+  {
+    "file": "copernicus/Copernicus_DSM_COG_10_N44_00_E006_00_DEM.tif",
+    "north": 44,
+    "east": 6,
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E006_00_DEM/Copernicus_DSM_COG_10_N44_00_E006_00_DEM.tif",
+    "sha256": "f5281ba7e3f3482b351716be32ec91a350004a8c1abee05f6eff08bdc6ad59a3"
+  },
+  {
+    "file": "copernicus/Copernicus_DSM_COG_10_N44_00_E007_00_DEM.tif",
+    "north": 44,
+    "east": 7,
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E007_00_DEM/Copernicus_DSM_COG_10_N44_00_E007_00_DEM.tif",
+    "sha256": "46c935ca378cb9b0e78b98c7232d9552b6d37248de6ce123ba187abb3954e352"
+  },
+  {
+    "file": "copernicus/Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif",
+    "north": 45,
+    "east": 6,
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif",
+    "sha256": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce"
+  },
+  {
+    "file": "copernicus/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+    "north": 45,
+    "east": 7,
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+    "sha256": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95"
+  }
+]

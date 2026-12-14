@@ -1,0 +1,44 @@
+[
+  {
+    "file": "pg10907.txt",
+    "title": "Livy, History of Rome IX–XXVI, English, Project Gutenberg 10907",
+    "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt",
+    "sha256": "f9fbcc96c84f6fd138a332979030102fd9c6f550c7f732539fd4c17e21c725d5"
+  },
+  {
+    "file": "pg12582.txt",
+    "title": "Livy, History of Rome XXVII–XXXVI, English, Project Gutenberg 12582",
+    "url": "https://www.gutenberg.org/cache/epub/12582/pg12582.txt",
+    "sha256": "161bacf235fecb4dcbd6d0c3df72c671ca3c10128a786e48f7593800306c78b2"
+  },
+  {
+    "file": "pg44125.txt",
+    "title": "Polybius, Histories I, English, Project Gutenberg 44125",
+    "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt",
+    "sha256": "5877226cb1aa431e0b7faff933f22fc02cf92a8ce21fefe0e93509a909b7bea7"
+  },
+  {
+    "file": "pg44126.txt",
+    "title": "Polybius, Histories II, English, Project Gutenberg 44126",
+    "url": "https://www.gutenberg.org/cache/epub/44126/pg44126.txt",
+    "sha256": "8342147f7eb2d0325c3df4b80d56adcac72f5a0f45a2499cab9db44315d78c26"
+  },
+  {
+    "file": "phi0914.phi001.perseus-lat2.xml",
+    "title": "Livy, Latin, Perseus Digital Library",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/ec4cd4eacc2fb15239e769bb45e8cc4770ee2412/data/phi0914/phi001/phi0914.phi001.perseus-lat2.xml",
+    "sha256": "d8f71c7960ccc3f86a98702b456b9a7b818212a8b591cf4fea6e0fa27a135ae0"
+  },
+  {
+    "file": "tlg0543.tlg001.perseus-grc2.xml",
+    "title": "Polybius, Greek, Perseus Digital Library",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml",
+    "sha256": "cacc37c4f83cb7b4a7164e9088abb1c8fa9937d4cc1c834446d3c33f688fb6b9"
+  },
+  {
+    "file": "zenodo-20622647/data.zip",
+    "title": "Emilio Berti, Energy costs of Hannibal's alpine crossing, data, CC BY 4.0",
+    "url": "https://zenodo.org/records/20622647/files/data.zip?download=1",
+    "sha256": "5c811ec2d73a26314291a830e38a6f44510732a224526c2d0d03d74b1c3012d8"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "author": "Polybius",
+    "reader": "A",
+    "ms": 18863,
+    "lengths": [
+      206,
+      221
+    ],
+    "quotes": [
+      {
+        "line": 9946,
+        "quote": "Next day he began the descent"
+      },
+      {
+        "line": 9936,
+        "quote": "the view of Italy: which lay\nstretched out in both directions below those mountains"
+      }
+    ]
+  },
+  {
+    "author": "Polybius",
+    "reader": "B",
+    "ms": 9526,
+    "lengths": [
+      127,
+      187
+    ],
+    "quotes": [
+      {
+        "line": 9946,
+        "quote": "Next day he began the descent"
+      },
+      {
+        "line": 9936,
+        "quote": "the view of Italy: which lay\nstretched out in both directions below those mountains"
+      }
+    ]
+  },
+  {
+    "author": "Livy",
+    "reader": "A",
+    "ms": 38902,
+    "lengths": [
+      213,
+      208
+    ],
+    "quotes": [
+      {
+        "line": 6400,
+        "quote": "Hannibal, having advanced before the standards, and ordered the\nsoldiers to halt on a certain eminence, whence there was a prospect\nfar and wide, points out to them Italy"
+      },
+      {
+        "line": 6401,
+        "quote": "soldiers to halt on a certain eminence, whence there was a prospect\nfar and wide, points out to them Italy and the plains of the Po"
+      }
+    ]
+  },
+  {
+    "author": "Livy",
+    "reader": "B",
+    "ms": 9342,
+    "lengths": [
+      176,
+      176
+    ],
+    "quotes": [
+      {
+        "line": 6400,
+        "quote": "Hannibal, having advanced before the standards, and ordered the\nsoldiers to halt"
+      },
+      {
+        "line": 6401,
+        "quote": "on a certain eminence, whence there was a prospect\nfar and wide, points out to them Italy and the plains of the Po,\nextending themselves beneath the Alpine mountains"
+      }
+    ]
+  }
+]

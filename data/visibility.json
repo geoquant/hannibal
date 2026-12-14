@@ -1,0 +1,673 @@
+{
+  "method": "Pilot: modern DEM, approximate heights, 1.7 m eye, ground endpoints, ≤10 m bilinear steps, spherical curvature, no refraction. Visible includes uncertain profiles crossing suspect lows. See VISIBILITY.md.",
+  "crs": "EPSG:3064",
+  "targets": 33,
+  "locations": [
+    [
+      381000,
+      4977000
+    ],
+    [
+      386000,
+      4977000
+    ],
+    [
+      391000,
+      4977000
+    ],
+    [
+      401000,
+      4977000
+    ],
+    [
+      406000,
+      4977000
+    ],
+    [
+      411000,
+      4977000
+    ],
+    [
+      381000,
+      4982000
+    ],
+    [
+      386000,
+      4982000
+    ],
+    [
+      391000,
+      4982000
+    ],
+    [
+      396000,
+      4982000
+    ],
+    [
+      401000,
+      4982000
+    ],
+    [
+      406000,
+      4982000
+    ],
+    [
+      411000,
+      4982000
+    ],
+    [
+      386000,
+      4987000
+    ],
+    [
+      391000,
+      4987000
+    ],
+    [
+      396000,
+      4987000
+    ],
+    [
+      411000,
+      4987000
+    ],
+    [
+      391000,
+      4992000
+    ],
+    [
+      396000,
+      4992000
+    ],
+    [
+      401000,
+      4992000
+    ],
+    [
+      391000,
+      4997000
+    ],
+    [
+      396000,
+      4997000
+    ],
+    [
+      401000,
+      4997000
+    ],
+    [
+      406000,
+      4997000
+    ],
+    [
+      411000,
+      4997000
+    ],
+    [
+      391000,
+      5002000
+    ],
+    [
+      396000,
+      5002000
+    ],
+    [
+      401000,
+      5002000
+    ],
+    [
+      406000,
+      5002000
+    ],
+    [
+      396000,
+      5007000
+    ],
+    [
+      401000,
+      5007000
+    ],
+    [
+      406000,
+      5007000
+    ],
+    [
+      411000,
+      5007000
+    ]
+  ],
+  "routes": [
+    {
+      "id": 0,
+      "passName": "Col de Montgenèvre",
+      "offsetM": 5044,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 323442.9,
+          "northing": 4979436.7,
+          "height": 1885.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1864.5
+        },
+        {
+          "km": 1,
+          "easting": 324142.2,
+          "northing": 4980086.9,
+          "height": 1804.0,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1799.3
+        },
+        {
+          "km": 2,
+          "easting": 324692.6,
+          "northing": 4979875.4,
+          "height": 1559.4,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1554.7
+        },
+        {
+          "km": 3,
+          "easting": 324561.9,
+          "northing": 4979473.1,
+          "height": 1502.1,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1494.4
+        },
+        {
+          "km": 4,
+          "easting": 325351.9,
+          "northing": 4979651.7,
+          "height": 1417.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1415.2
+        },
+        {
+          "km": 5,
+          "easting": 325571.9,
+          "northing": 4980080.0,
+          "height": 1353.7,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1352.5
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "passName": "Col de la Traversette",
+      "offsetM": 1,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 346828.0,
+          "northing": 4952657.3,
+          "height": 2944.3,
+          "visible": 3,
+          "uncertain": 3,
+          "clear": [
+            4,
+            5,
+            12
+          ],
+          "suspect": [
+            4,
+            5,
+            12
+          ],
+          "comparison": [
+            4,
+            5
+          ],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2942.4
+        },
+        {
+          "km": 1,
+          "easting": 347545.9,
+          "northing": 4951972.9,
+          "height": 2469.7,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2467.9
+        },
+        {
+          "km": 2,
+          "easting": 348497.8,
+          "northing": 4951680.6,
+          "height": 2174.8,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2168.7
+        },
+        {
+          "km": 3,
+          "easting": 349400.5,
+          "northing": 4951342.2,
+          "height": 1972.2,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1966.4
+        },
+        {
+          "km": 4,
+          "easting": 350293.9,
+          "northing": 4951427.8,
+          "height": 1770.9,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1764.8
+        },
+        {
+          "km": 5,
+          "easting": 351238.2,
+          "northing": 4951435.9,
+          "height": 1702.6,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1701.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "passName": "Col de Clapier",
+      "offsetM": -6623,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 336794.0,
+          "northing": 5003744.1,
+          "height": 2479.9,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2478.2
+        },
+        {
+          "km": 1,
+          "easting": 337160.6,
+          "northing": 5003116.1,
+          "height": 2275.4,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2271.1
+        },
+        {
+          "km": 2,
+          "easting": 337601.0,
+          "northing": 5002868.8,
+          "height": 2069.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2071.6
+        },
+        {
+          "km": 3,
+          "easting": 337812.2,
+          "northing": 5002408.2,
+          "height": 1862.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1871.9
+        },
+        {
+          "km": 4,
+          "easting": 338101.5,
+          "northing": 5002356.2,
+          "height": 1684.6,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1687.4
+        },
+        {
+          "km": 5,
+          "easting": 338458.1,
+          "northing": 5002391.3,
+          "height": 1517.6,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1514.9
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "passName": "Col du Mont-Cenis",
+      "offsetM": 4707,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 339138.9,
+          "northing": 5011824.3,
+          "height": 2097.4,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2094.5
+        },
+        {
+          "km": 1,
+          "easting": 339601.7,
+          "northing": 5010954.6,
+          "height": 2080.0,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2078.0
+        },
+        {
+          "km": 2,
+          "easting": 340208.1,
+          "northing": 5010193.6,
+          "height": 2035.9,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2034.1
+        },
+        {
+          "km": 3,
+          "easting": 340524.3,
+          "northing": 5009366.6,
+          "height": 2022.0,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2018.9
+        },
+        {
+          "km": 4,
+          "easting": 340374.1,
+          "northing": 5009229.4,
+          "height": 1957.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1954.4
+        },
+        {
+          "km": 5,
+          "easting": 339881.6,
+          "northing": 5009038.4,
+          "height": 1895.0,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1893.1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "passName": "Col de Montgenèvre",
+      "offsetM": 5044,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 323442.9,
+          "northing": 4979436.7,
+          "height": 1885.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1864.5
+        },
+        {
+          "km": 1,
+          "easting": 324142.2,
+          "northing": 4980086.9,
+          "height": 1804.0,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1799.3
+        },
+        {
+          "km": 2,
+          "easting": 324692.6,
+          "northing": 4979875.4,
+          "height": 1559.4,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1554.7
+        },
+        {
+          "km": 3,
+          "easting": 324561.9,
+          "northing": 4979473.1,
+          "height": 1502.1,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1494.4
+        },
+        {
+          "km": 4,
+          "easting": 325351.9,
+          "northing": 4979651.7,
+          "height": 1417.5,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1415.2
+        },
+        {
+          "km": 5,
+          "easting": 325571.9,
+          "northing": 4980080.0,
+          "height": 1353.7,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1352.5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "passName": "Col de la Traversette",
+      "offsetM": 1,
+      "samples": [
+        {
+          "km": 0,
+          "easting": 346828.0,
+          "northing": 4952657.3,
+          "height": 2944.3,
+          "visible": 3,
+          "uncertain": 3,
+          "clear": [
+            4,
+            5,
+            12
+          ],
+          "suspect": [
+            4,
+            5,
+            12
+          ],
+          "comparison": [
+            4,
+            5
+          ],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2942.4
+        },
+        {
+          "km": 1,
+          "easting": 347545.9,
+          "northing": 4951972.9,
+          "height": 2469.7,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2467.9
+        },
+        {
+          "km": 2,
+          "easting": 348497.8,
+          "northing": 4951680.6,
+          "height": 2174.8,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 2168.7
+        },
+        {
+          "km": 3,
+          "easting": 349400.5,
+          "northing": 4951342.2,
+          "height": 1972.2,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1966.4
+        },
+        {
+          "km": 4,
+          "easting": 350293.9,
+          "northing": 4951427.8,
+          "height": 1770.9,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1764.8
+        },
+        {
+          "km": 5,
+          "easting": 351238.2,
+          "northing": 4951435.9,
+          "height": 1702.6,
+          "visible": 0,
+          "uncertain": 0,
+          "clear": [],
+          "suspect": [],
+          "comparison": [],
+          "comparisonSuspect": [],
+          "comparisonHeight": 1701.2
+        }
+      ]
+    }
+  ]
+}

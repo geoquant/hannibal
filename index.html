@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hannibal · Across the Alps, 218 BCE</title>
+    <meta name="theme-color" content="#f8f5eb" />
+    <link rel="stylesheet" href="atlas.css" />
+    <script type="module" src="atlas.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg viewBox="0 0 56 37" width="46" height="36" aria-hidden="true">
+          <path
+            d="M2 32 18 8l6 8L32 3l21 29H2Zm12 0L28 10m-8 22 11-17 12 17M26 32l6-9 6 9"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </svg>
+        Hannibal
+      </h1>
+      <span class="edition">The Alpine crossing &nbsp; / &nbsp; 218 BCE</span>
+      <nav aria-label="Investigation">
+        <button data-tab="atlas" aria-pressed="true">Atlas</button
+        ><button data-tab="sources">Accounts</button><button data-tab="trial">Agent trial</button>
+      </nav>
+    </header>
+    <main>
+      <section
+        id="map"
+        aria-label="Interactive relief map of six model paths across the western Alps"
+      >
+        <div id="world">
+          <img
+            id="plate"
+            src="data/relief.webp"
+            alt="Shaded relief of the western Alps, north at top"
+          /><canvas hidden id="tilted"></canvas>
+        </div>
+        <svg id="overlay" width="100%" height="100%" aria-hidden="true"></svg>
+        <div class="map-tools">
+          <button id="tilt" aria-pressed="false" title="Tilt the terrain">3D</button
+          ><button id="zoomIn" aria-label="Zoom in">+</button
+          ><button id="zoomOut" aria-label="Zoom out">−</button
+          ><button id="home" aria-label="Reset map" title="Reset map">
+            <svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true">
+              <path
+                d="M3 9V3h6m4 0h6v6m0 4v6h-6m-4 0H3v-6"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="compass" aria-hidden="true">
+          N<svg width="28" height="43" viewBox="0 0 28 43">
+            <path d="M14 1 2 41l12-12 12 12Z" stroke="#1e322b" fill="#fffcf0" />
+            <path d="M14 1 2 41l12-12Z" fill="#1e322b" />
+          </svg>
+        </div>
+        <div id="scale"></div>
+        <div class="credit">
+          <a href="https://doi.org/10.5281/zenodo.20622647">E. Berti · NASA elevation</a> /
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </div>
+        <div id="legend">Model paths · not known tracks</div>
+      </section>
+      <aside id="notes" aria-label="Investigation notes">
+        <section id="atlas">
+          <div class="kicker">Western Alps &nbsp; / &nbsp; 218 BCE</div>
+          <h2>Where did Hannibal cross the Alps?</h2>
+          <p>
+            Two ancient accounts describe a view of the Po plain. Which mountain paths could have
+            offered it?
+          </p>
+          <label class="label" for="route">Modelled route</label
+          ><select id="route"></select>
+          <div id="numbers"></div>
+          <div class="row">
+            <h3>The view of Italy</h3>
+            <button id="focus">Locate ↗</button>
+          </div>
+          <p id="question">
+            Can you see the plain from here? Move one kilometre at a time beyond the model high
+            point.
+          </p>
+          <div id="steps" role="group" aria-label="Kilometres beyond the model high point"></div>
+          <div id="results" aria-live="polite"></div>
+          <button id="sightlines" aria-pressed="false">Map the 33 sightlines</button>
+          <details>
+            <summary>How the test works</summary>
+            <p id="method"></p>
+            <p>
+              Both tests use the same locations. The second replaces every elevation with Copernicus
+              GLO-30. Red lines clear both models; dashed lines clear only the first. The 3D relief
+              exaggerates height. Abrupt dips in the route profile can be data errors.
+            </p>
+            <p>
+              Comparison produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus
+              Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and
+              ESA; all rights reserved.
+            </p>
+            <p>
+              Targets are 5 km apart on a grid near Turin, at estimated heights of 150–300 m. A line
+              that dips over terrain below 150 m is flagged for review. The test samples just six
+              places per route. It cannot rule a pass in or out.
+            </p>
+            <a href="https://github.com/geoquant/hannibal/blob/main/VISIBILITY.md"
+              >Read the calculation ↗</a
+            >
+          </details>
+          <button class="text-link" data-open="sources">Read the two accounts →</button>
+        </section>
+        <section id="sources" hidden>
+          <div class="kicker">Seven episodes &nbsp; / &nbsp; Two accounts</div>
+          <h2>The ancient accounts</h2>
+          <label for="episode" class="label">Episode</label
+          ><select id="episode"></select>
+          <div id="accounts"></div>
+          <button class="text-link" data-open="trial">Inspect the agent trial →</button>
+        </section>
+        <section id="trial" hidden>
+          <div class="kicker">Recorded trial &nbsp; / &nbsp; 01</div>
+          <h2>Can we trust the readers?</h2>
+          <p>
+            Two models each read both accounts in separate sessions. Each had to make two claims and
+            copy a passage for each. No reader saw another’s answer.
+          </p>
+          <div id="audit"></div>
+          <p>
+            One claim ran to 221 characters. The limit was 220. Its quotes still matched. The checks
+            measure transcription and format, not whether the interpretation is right.
+          </p>
+          <h3>Inspect the citations</h3>
+          <p>
+            Choose a reader to see which words it relied on. These are the source words, not
+            generated paraphrases.
+          </p>
+          <div id="readers"></div>
+          <div id="evidence"></div>
+          <button class="text-link" data-open="sources">Compare the full passages →</button>
+        </section>
+      </aside>
+      <section id="profile" aria-label="Explore the route elevation">
+        <div class="row">
+          <div><span id="pass"></span> <span id="via"></span></div>
+          <output id="position" for="scrub"></output>
+        </div>
+        <div id="plot">
+          <svg width="100%" height="100%" preserveAspectRatio="none" aria-hidden="true"></svg
+          ><input
+            type="range"
+            min="0"
+            value="0"
+            step="1"
+            id="scrub"
+            aria-label="Move along the model path"
+          />
+        </div>
+        <div class="row ticks">
+          <span>Livron-sur-Drôme</span><span>Drag to explore</span><span>Po valley</span>
+        </div>
+      </section>
+    </main>
+    <div id="loading" role="status">Drawing the Alps…</div>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "island",
+    "title": "The Island",
+    "question": "Both accounts give four days to the Island. Do the rivers they name lead to the same confluence?",
+    "polybius": {
+      "ref": "3.49",
+      "lines": "9765–9774",
+      "quote": "Meanwhile, after four days’ march from the passage of the Rhone, Hannibal arrived at the place called the Island, a district thickly inhabited and exceedingly productive of corn. Its name is derived from its natural features: for the Rhone and Isara flowing on either side of it make the apex of a triangle where they meet, very nearly of the same size and shape as the delta of the Nile, except that the base of the latter is formed by the sea into which its various streams are discharged, while in the case of the former this base is formed by mountains difficult to approach or climb, and, so to speak, almost inaccessible.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=Meanwhile%2C%20after%20four%20days%E2%80%99%20march%20from%20the"
+    },
+    "livy": {
+      "ref": "21.31",
+      "lines": "6223–6227",
+      "quote": "After four days' march he came to the Island: there the streams of the Arar and the Rhone, flowing down from different branches of the Alps, after embracing a pretty large tract of country, flow into one. The name of the Island is given to the plains that lie between them.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=After%20four%20days%27%20march%20he%20came%20to"
+    }
+  },
+  {
+    "id": "camp",
+    "title": "Two days at the summit",
+    "question": "Would a camp near the crest fit both descriptions, or does either require the highest point?",
+    "polybius": {
+      "ref": "3.53",
+      "lines": "9922–9927",
+      "quote": "The ninth day’s march brought him to the head of the pass: and there he encamped for two days, partly to rest his men and partly to allow stragglers to come up. Whilst they were there, many of the horses who had taken fright and run away, and many of the beasts of burden that had got rid of their loads, unexpectedly appeared: they had followed the tracks of the army and now joined the camp.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=The%20ninth%20day%E2%80%99s%20march%20brought%20him%20to"
+    },
+    "livy": {
+      "ref": "21.35",
+      "lines": "6386–6394",
+      "quote": "On the ninth day they came to a summit of the Alps, chiefly through places trackless; and after many mistakes of their way, which were caused either by the treachery of the guides, or, when they were not trusted, by entering valleys at random, on their own conjectures of the route. For two days they remained encamped on the summit; and rest was given to the soldiers, exhausted with toil and fighting: and several beasts of burden, which had fallen down among the rocks, by following the track of the army arrived at the camp.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=On%20the%20ninth%20day%20they%20came%20to"
+    }
+  },
+  {
+    "id": "view",
+    "title": "A view of the Po plain",
+    "question": "Could the army have left camp and reached Livy’s viewpoint before the descent that Polybius dates to the next day?",
+    "polybius": {
+      "ref": "3.54",
+      "lines": "9931–9948",
+      "quote": "But by this time, it being nearly the period of the setting of the Pleiads, the snow was beginning to be thick on the heights; and seeing his men in low spirits, owing both to the fatigue they had gone through, and that which still lay before them, Hannibal called them together and tried to cheer them by dwelling on the one possible topic of consolation in his power, namely the view of Italy: which lay stretched out in both directions below those mountains, giving the Alps the appearance of a citadel to the whole of Italy. By pointing therefore to the plains of the Padus, and reminding them of the friendly welcome which awaited them from the Gauls who lived there, and at the same time indicating the direction of Rome itself, he did somewhat to raise the drooping spirits of his men. Next day he began the descent, in which he no longer met with any enemies, except some few secret pillagers; but from the dangerous ground and the snow he lost almost as many men as on the ascent.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=But%20by%20this%20time%2C%20it%20being%20nearly"
+    },
+    "livy": {
+      "ref": "21.35",
+      "lines": "6397–6407",
+      "quote": "On the standards being moved forward at daybreak, when the army proceeded slowly over all places entirely blocked up with snow, and languor and despair strongly appeared in the countenances of all, Hannibal, having advanced before the standards, and ordered the soldiers to halt on a certain eminence, whence there was a prospect far and wide, points out to them Italy and the plains of the Po, extending themselves beneath the Alpine mountains; and said \"that they were now surmounting not only the ramparts of Italy, but also of the city of Rome; that the rest of the journey would be smooth and down-hill; that after one, or, at most, a second battle, they would have the citadel and capital of Italy in their power and possession.\"",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=On%20the%20standards%20being%20moved%20forward%20at"
+    }
+  },
+  {
+    "id": "landslip",
+    "title": "The broken path",
+    "question": "What does each author measure: the stretch of damaged path or the drop below it?",
+    "polybius": {
+      "ref": "3.54",
+      "lines": "9952–9957",
+      "quote": "The troops however bore up against the fatigue, having now grown accustomed to such hardships; but when they came to a place where the path was too narrow for the elephants or beasts of burden to pass,—and which, narrowed before by landslips extending about a stade and a half, had recently been made more so by another landslip,—then once more despondency and consternation fell upon the troops.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=The%20troops%20however%20bore%20up%20against%20the"
+    },
+    "livy": {
+      "ref": "21.36",
+      "lines": "6417–6422",
+      "quote": "They then came to a rock much more narrow, and formed of such perpendicular ledges, that a light-armed soldier, carefully making the attempt, and clinging with his hands to the bushes and roots around, could with difficulty lower himself down. The ground, even before very steep by nature, had been broken by a recent falling away of the earth into a precipice of nearly a thousand feet in depth.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=They%20then%20came%20to%20a%20rock%20much"
+    }
+  },
+  {
+    "id": "snow",
+    "title": "Two layers of snow",
+    "question": "Which account dates the lower layer, and what could its survival tell us about this particular slope?",
+    "polybius": {
+      "ref": "3.55",
+      "lines": "9964–9971",
+      "quote": "For the present fall of snow coming upon the top of that which was there before, and had remained from the last winter, it was found that the former, being fresh, was soft and offered no resistance to the foot; but when the feet reached the lower frozen snow, they could no longer make any impression upon it, but the men found both their feet slipping from under them, as though they were on hard ground with a layer of mud on the top.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=For%20the%20present%20fall%20of%20snow%20coming"
+    },
+    "livy": {
+      "ref": "21.36",
+      "lines": "6427–6433",
+      "quote": "But this route also proved impracticable; for while the new snow of a moderate depth remained on the old, which had not been removed, their footsteps were planted with ease as they walked upon the new snow, which was soft and not too deep; but when it was dissolved by the trampling of so many men and beasts of burden, they then walked on the bare ice below, and through the dirty fluid formed by the melting snow.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=But%20this%20route%20also%20proved%20impracticable%3B%20for"
+    }
+  },
+  {
+    "id": "trees",
+    "title": "Trees by the cliff",
+    "question": "Does Livy place the trees at the summit, or could the cliff be lower on the slope?",
+    "polybius": {
+      "ref": "3.55",
+      "lines": "9989–9993",
+      "quote": "For the tops of the Alps, and the parts immediately below them, are completely treeless and bare of vegetation, because the snow lies there summer and winter; but about half-way down the slopes on both sides they produce trees and shrubs, and are, in fact, fit for human habitation.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=For%20the%20tops%20of%20the%20Alps%2C%20and"
+    },
+    "livy": {
+      "ref": "21.37",
+      "lines": "6447–6464",
+      "quote": "At length, after the men and beasts of burden had been fatigued to no purpose, the camp was pitched on the summit, the ground being cleared for that purpose with great difficulty, so much snow was there to be dug out and carried away. The soldiers being then set to make a way down the cliff by which alone a passage could be effected, and it being necessary that they should cut through the rocks, having felled and lopped a number of large trees which grew around, they make a huge pile of timber; and as soon as a strong wind fit for exciting the flames arose, they set fire to it, and, pouring vinegar on the heated stones, they render them soft and crumbling. They then open a way with iron instruments through the rock thus heated by the fire, and soften its declivities by gentle windings, so that not only the beasts of burden, but also the elephants could be led down it. Four days were spent about this rock, the beasts nearly perishing through hunger: for the summits of the mountains are for the most part bare, and if there is any pasture the snows bury it. The lower parts contain valleys, and some sunny hills, and rivulets flowing beside woods, and scenes more worthy of the abode of man.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=At%20length%2C%20after%20the%20men%20and%20beasts"
+    }
+  },
+  {
+    "id": "duration",
+    "title": "Fifteen days",
+    "question": "Both give fifteen days. Where would you start and stop the count on a map?",
+    "polybius": {
+      "ref": "3.56",
+      "lines": "10003–10009",
+      "quote": "The whole march from New Carthage had occupied five months, the actual passage of the Alps fifteen days; and he now boldly entered the valley of the Padus, and the territory of the Insubres, with such of his army as survived, consisting of twelve thousand Libyans and eight thousand Iberians, and not more than six thousand cavalry in all, as he himself distinctly states on the column erected on the promontory of Lacinium to record the numbers.",
+      "url": "https://www.gutenberg.org/cache/epub/44125/pg44125.txt#:~:text=The%20whole%20march%20from%20New%20Carthage%20had"
+    },
+    "livy": {
+      "ref": "21.38",
+      "lines": "6469–6471",
+      "quote": "In this manner chiefly they came to Italy in the fifth month (as some authors relate) after leaving New Carthage, having crossed the Alps in fifteen days.",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt#:~:text=In%20this%20manner%20chiefly%20they%20came%20to"
+    }
+  }
+]
