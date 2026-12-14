@@ -224,6 +224,7 @@ function profile() {
 }
 function setSample(k) {
   sample = k;
+  $("expedition").href = `expedition.html?route=${index}&km=${k}`;
   const test = pilot.routes[index];
   const s = test.samples[k],
     p = route.path;
@@ -440,7 +441,11 @@ async function start() {
       }
     if (pick !== index) choose(pick);
   };
-  choose(1);
+  const params = new URLSearchParams(location.search);
+  const pathId = Number(params.get("route") ?? 1);
+  const station = Number(params.get("km"));
+  choose([0, 1, 2, 3, 4, 5].includes(pathId) ? pathId : 1);
+  if ([1, 2, 3, 4, 5].includes(station)) setSample(station);
   readEpisode("view");
   readTrial(0);
   show("atlas");

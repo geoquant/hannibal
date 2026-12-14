@@ -1,0 +1,371 @@
+main {
+  height: auto;
+  display: block;
+}
+nav {
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 500;
+}
+#look {
+  height: clamp(360px, 55dvh, 700px);
+  background: #2a4146;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+  color: #fffdf0;
+  user-select: none;
+}
+#look:focus-visible {
+  outline: 3px solid #f6b86a;
+  outline-offset: -4px;
+}
+#look:active {
+  cursor: grabbing;
+}
+#stage,
+#scene,
+#pins,
+#veil,
+#bearing {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#scene {
+  width: 100%;
+  height: 100%;
+}
+#veil {
+  background: linear-gradient(180deg, #10252e85, transparent 42%, transparent 70%, #0c1b26b0);
+}
+#pins {
+  z-index: 1;
+}
+#bearing {
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 3px #122;
+  opacity: 0.92;
+}
+#bearing span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  padding-top: 10px;
+}
+#bearing span:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 6px;
+  top: 0;
+  border-left: 1px solid;
+}
+.caption {
+  position: absolute;
+  top: 48px;
+  left: 4vw;
+  text-shadow: 0 1px 5px #142b34b3;
+  pointer-events: none;
+}
+.caption h2 {
+  font-size: clamp(40px, 5vw, 72px);
+  margin: 5px 0 10px;
+  letter-spacing: -0.04em;
+}
+.eyebrow,
+#kmTitle,
+.walk label,
+#drop,
+#sectionMeta,
+.key {
+  font: 600 11px/1.4 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+#altitude {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+#sceneState {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #1a2b2c;
+  padding: 10px 15px;
+  border-radius: 3px;
+}
+#instructions,
+#controls {
+  position: absolute;
+  bottom: 20px;
+  left: 4vw;
+  font-size: 13px;
+  text-shadow: 0 1px 4px #000;
+}
+#controls {
+  left: auto;
+  right: 4vw;
+  display: flex;
+  gap: 5px;
+}
+#controls button {
+  border: 1px solid #ffffff90;
+  border-radius: 4px;
+  padding: 0 13px;
+  min-height: 39px;
+  color: white;
+  background: #102b32a8;
+}
+#controls button:hover,
+#controls [aria-pressed="true"] {
+  background: #fff9e9;
+  color: var(--ink);
+}
+.pin {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1.5px solid #fffcec;
+  background: #18313599;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 1px #182c2a;
+}
+.pin.clear {
+  background: #ff5e1d;
+}
+.pin.selected {
+  width: 16px;
+  height: 16px;
+  z-index: 1;
+  border-width: 3px;
+}
+.pin.selected::before {
+  position: absolute;
+  content: "";
+  width: 1px;
+  height: 43px;
+  background: #fff;
+  left: 50%;
+  bottom: 100%;
+  box-shadow: 0 0 3px #132430;
+}
+.pin span {
+  position: absolute;
+  bottom: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #122e2e;
+  color: #fff9ea;
+  font-size: 13px;
+  padding: 7px 11px;
+  border-radius: 3px;
+}
+.walk,
+.analysis,
+footer {
+  padding: 24px max(4vw, calc((100vw - 1330px) / 2));
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 2.1fr;
+  gap: 6vw;
+  align-items: center;
+}
+.walk {
+  background: #efecdf;
+}
+.walk label,
+#kmTitle {
+  color: #424c46;
+}
+.walk select {
+  display: block;
+  margin-top: 8px;
+  text-transform: none;
+  font: 21px var(--serif);
+  background: var(--paper);
+}
+#drop {
+  color: var(--red);
+  letter-spacing: 0.5px;
+}
+.stations {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+}
+.stations button {
+  min-height: 44px;
+  flex: 1;
+  border: 1px solid #c8c9bb;
+  font-size: 14px;
+  background: var(--paper);
+  border-radius: 3px;
+}
+.stations button:hover,
+#offsets button:hover {
+  border-color: var(--ink);
+}
+.stations [aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+.analysis {
+  align-items: start;
+  padding-block: 42px;
+  grid-template-columns: 1fr 1.6fr;
+}
+.analysis h2 {
+  font-size: clamp(32px, 3vw, 48px);
+  margin-top: 9px;
+}
+.analysis h3 {
+  font-size: 27px;
+}
+.analysis p {
+  line-height: 1.6;
+}
+.sectionPlot {
+  padding-top: 17px;
+}
+#targets,
+#offsets {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(7, 1fr);
+  max-width: 310px;
+}
+#targets button,
+#offsets button {
+  border-radius: 3px;
+  min-height: 34px;
+  border: 1px solid #d9dbcc;
+  color: #405450;
+  font-size: 12px;
+}
+#targets .clear {
+  background: #ac3713;
+  color: white;
+}
+#targets button:hover,
+#targets [aria-pressed="true"],
+#offsets [aria-pressed="true"] {
+  outline: 2px solid var(--ink);
+  outline-offset: 0;
+}
+#targets [aria-pressed="true"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.key {
+  display: flex;
+  justify-content: space-between;
+  max-width: 310px;
+  letter-spacing: 0.6px;
+  margin-top: 8px;
+  color: var(--muted);
+}
+.key span:first-child,
+#verdict {
+  color: var(--red);
+}
+#sectionMeta {
+  margin: 12px 0;
+  color: var(--muted);
+}
+#cut {
+  overflow: visible;
+}
+#offsets {
+  grid-template-columns: repeat(5, 1fr);
+}
+#offsets button {
+  background: rgba(32, 88, 69, var(--tone));
+  font-size: 16px;
+  min-height: 43px;
+}
+#audit {
+  scroll-margin-top: 70px;
+}
+details + details {
+  border-top: none;
+}
+footer {
+  display: block;
+  font: 12px/1.6 var(--sans);
+  color: var(--muted);
+}
+footer a {
+  font-size: inherit;
+}
+@media (max-width: 830px) {
+  .walk,
+  .analysis {
+    gap: 20px;
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+  .caption {
+    top: 42px;
+  }
+  .walk label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .walk select {
+    margin: 0;
+    width: 60%;
+    font-size: 18px;
+  }
+  #instructions {
+    display: none;
+  }
+  #controls {
+    bottom: 12px;
+  }
+  .stations button {
+    font-size: 12px;
+  }
+  #look {
+    height: clamp(335px, 48svh, 500px);
+  }
+  #kmTitle,
+  #drop {
+    font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+  .pin span {
+    font-size: 12px;
+  }
+  .eyebrow {
+    font-size: 10px;
+  }
+  .sectionPlot {
+    padding: 0;
+  }
+  #targets button {
+    min-height: 37px;
+  }
+  #verdict {
+    font-size: 13px;
+  }
+  .analysis h3 {
+    font-size: 23px;
+  }
+  .analysis p {
+    margin: 10px 0 16px;
+  }
+}

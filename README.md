@@ -16,6 +16,10 @@ python3 serve.py
 
 Open [127.0.0.1:8218](http://127.0.0.1:8218). No packages, tokens or source downloads needed to view it. Choose a path, scrub the elevation profile or tilt the relief. **Map the 33 sightlines** compares two modern terrain grids. The **Accounts** tab pairs 14 passages with edition-specific references.
 
+**[Expedition · 24 model viewpoints](EXPEDITION.md)** — choose *Explore at eye level* to pan across the ridges. Move along the path and inspect the terrain between you and any of the 33 lowland locations. The field notes show what happens when the observer shifts just 25 m and where two of eight reviewers quoted a question instead of the evidence.
+
+![Illustrated panorama of the view toward the Po plain](expedition.jpg)
+
 **Pilot result:** from the model high point near Traversette, three lines clear the first grid, all flagged for suspect dips. Two of those same lines clear the Copernicus grid without the flag. None of the other sampled high points or onward locations returned a clear line. This is a small test of specific places, not a route identification. [Methods and limitations](VISIBILITY.md).
 
 The **Agent trial** is a recording, never a launch control. Four separate sessions, two models (A and B) × two excerpts, made one timing claim and one viewpoint claim each. All eight quotations matched the pinned source verbatim. One claim exceeded 220 characters by one. The public extract contains source quotations, line numbers, timings and claim lengths, not session identifiers or generated interpretations. Claims cannot be checked semantically from those metrics; use [the accounts](TEXTS.md) to investigate the episode. The input excerpts were selected in advance. No model picked the viewpoints or calculated the sightlines.
@@ -47,6 +51,8 @@ python3 passages.py                # regenerate the 14 excerpts
 python3 -m pip install -r requirements.txt
 python3 relief.py                  # shaded plate, depth illustration and tracks
 python3 visibility.py              # both sets of line-of-sight calculations
+python3 sensitivity.py             # 25 positions around the Traversette observer
+python3 panorama.py                # 24 panoramas and 792 terrain sections
 python3 check.py                   # offline checks, including the recorded quotations
 ```
 

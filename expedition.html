@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>At eye level · Hannibal</title>
+    <link rel="stylesheet" href="atlas.css" />
+    <link rel="stylesheet" href="expedition.css" />
+    <script type="module" src="expedition.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg viewBox="0 0 56 37" width="46" height="36" aria-hidden="true">
+          <path
+            d="M2 32 18 8l6 8L32 3l21 29H2Zm12 0L28 10m-8 22 11-17 12 17M26 32l6-9 6 9"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >Hannibal
+      </h1>
+      <span class="edition">Field study &nbsp; / &nbsp; 218 BCE</span>
+      <nav aria-label="Investigation">
+        <a href="./" id="back">← Atlas</a><a href="#audit">Field notes</a>
+      </nav>
+    </header>
+    <main>
+      <section
+        id="look"
+        aria-label="Panorama from the route"
+        tabindex="0"
+        aria-describedby="instructions"
+      >
+        <div id="stage" hidden>
+          <img alt="Model of the western Alps facing the Po plain" draggable="false" id="scene" />
+          <div id="pins"></div>
+        </div>
+        <div id="veil"></div>
+        <div id="bearing" aria-hidden="true"></div>
+        <div class="caption">
+          <div class="eyebrow">The western Alps &nbsp; / &nbsp; Model view</div>
+          <h2 id="title">Traversette</h2>
+          <div id="altitude"></div>
+        </div>
+        <div id="sceneState" role="status">Rendering the view…</div>
+        <div id="instructions">Drag or use arrow keys to look around</div>
+        <div id="controls">
+          <button id="labels" aria-pressed="true">Markers</button
+          ><button id="lens" aria-pressed="false">2×</button><button id="reset">Recenter</button>
+        </div>
+      </section>
+      <section class="walk" aria-label="Expedition route">
+        <label
+          >Path through<select id="passChoice">
+            <option value="1">Traversette</option>
+            <option value="0">Montgenèvre</option>
+            <option value="2">Clapier</option>
+            <option value="3">Mont Cenis</option>
+          </select></label
+        >
+        <div class="walkRight">
+          <div class="row">
+            <span id="kmTitle">Distance from model high point</span><span id="drop"></span>
+          </div>
+          <div class="stations" role="group" aria-labelledby="kmTitle"></div>
+        </div>
+      </section>
+      <section class="analysis">
+        <div>
+          <span class="kicker">01 &nbsp; / &nbsp; Test the view</span>
+          <h2>Can you see the plain?</h2>
+          <p id="finding" aria-live="polite"></p>
+          <div
+            id="targets"
+            role="group"
+            aria-label="Grid near Turin, north up. Choose a target to inspect its terrain profile."
+          ></div>
+          <div class="key"><span>● &nbsp; Clear</span> ○ &nbsp; Blocked <span>5 km grid</span></div>
+        </div>
+        <div class="sectionPlot">
+          <div class="row">
+            <h3 id="target"></h3>
+            <span id="verdict"></span>
+          </div>
+          <div id="sectionMeta"></div>
+          <svg
+            id="cut"
+            width="100%"
+            height="165"
+            role="img"
+            aria-label="Terrain between observer and target, with line of sight"
+          ></svg>
+          <p id="explain"></p>
+          <details>
+            <summary>How to read this view</summary>
+            <p>
+              The observer stands 1.7 m above the modern Copernicus surface. Each dot represents a
+              ground location near Turin, not an area. A hollow marker indicates a bearing behind
+              terrain. The shaded profile includes Earth curvature and exaggerates vertical scale.
+              The test samples the native grid at intervals of at most 10 m, not the panorama
+              pixels.
+            </p>
+            <p>
+              This is an illustration, not a photograph or a reconstruction of ancient weather. Sky,
+              light, vegetation colours and haze are illustrative. The panorama covers 180° around
+              the direction of the grid centre and ends at the terrain boundary or 105 km, whichever
+              comes first. A geometric opening may be too small to recognize.
+            </p>
+            <a href="https://github.com/geoquant/hannibal/blob/main/EXPEDITION.md"
+              >Methods and checks ↗</a
+            >
+          </details>
+        </div>
+      </section>
+      <section class="analysis" id="audit">
+        <div>
+          <span class="kicker">02 &nbsp; / &nbsp; Field notes</span>
+          <h2>Move 25 metres west.</h2>
+          <p>
+            At Traversette’s model high point, two lines clear the terrain. A few dozen paces west,
+            neither does. Each square counts clear lines from a different observer position. North
+            is up; the centre is the original position. This test does not move the panorama.
+          </p>
+          <div
+            id="offsets"
+            role="group"
+            aria-label="Observer offsets at Traversette, north up, in 25 metre steps"
+          ></div>
+          <p id="shift" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3>Where were they standing?</h3>
+          <p>
+            <a href="https://www.gutenberg.org/ebooks/44125">Polybius 3.53–54</a> places the camp at
+            the head of the pass but doesn’t pin the assembly to the saddle. In
+            <a href="https://www.gutenberg.org/ebooks/10907">Livy 21.35</a>, daybreak dates the
+            departure. He gives no distance before the halt.
+          </p>
+          <p>
+            We sampled four distinct paths near the crest. Six approaches would double-count two
+            shared segments. The high point on the Clapier path is 6.6 km before its mapped pass
+            node. Even the final station is still short of it.
+          </p>
+          <h3>The reviewers’ mistake</h3>
+          <p>
+            Two models reviewed four synthetic scenarios in eight separate sessions. Six responses
+            quoted the evidence. Two quoted the question instead. See the exact words below. A
+            matching quote doesn’t guarantee a sound argument.
+          </p>
+          <div id="reviews"></div>
+        </div>
+      </section>
+      <footer>
+        Illustrations and comparisons produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and
+        © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union
+        and ESA; all rights reserved. Paths adapted from
+        <a href="https://doi.org/10.5281/zenodo.20622647">E. Berti (2026)</a> ·
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </footer>
+    </main>
+  </body>
+</html>

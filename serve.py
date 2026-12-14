@@ -4,18 +4,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 FILES = {name: mime for mime, names in {
-    'text/html; charset=utf-8': ['index.html'],
-    'text/css': ['atlas.css'],
-    'text/javascript': ['atlas.js'],
-    'image/webp': ['data/relief.webp'],
+    'text/html; charset=utf-8': ['index.html', 'expedition.html'],
+    'text/css': ['atlas.css', 'expedition.css'],
+    'text/javascript': ['atlas.js', 'expedition.js'],
+    'image/webp': ['data/relief.webp'] + [f'data/views/{p}-{s}.webp' for p in range(4) for s in range(6)],
     'image/png': ['data/depth.png'],
-    'application/json': ['data/' + name + '.json' for name in ('routes', 'passages', 'trial', 'visibility')],
+    'application/json': ['data/' + name + '.json' for name in ('routes', 'passages', 'trial', 'visibility', 'offsets', 'review')]
+                        + [f'data/views/{p}-{s}.json' for p in range(4) for s in range(6)],
 }.items() for name in names}
 
 
 class Atlas(BaseHTTPRequestHandler):
     def do_GET(self):
-        name = 'index.html' if self.path == '/' else self.path[1:]
+        path = self.path.partition('?')[0]
+        name = 'index.html' if path == '/' else path[1:]
         if name not in FILES:
             return self.send_error(404)
         data = (ROOT / name).read_bytes()

@@ -1,0 +1,62 @@
+[
+  {
+    "topic": "high-point",
+    "excerpt": "The highest sampled point along the path precedes the mapped pass node. The observer was placed at the sampled maximum.",
+    "question": "An atlas labels this the view from the pass node. What location assumption does that hide?",
+    "readers": [
+      {
+        "ms": 6525,
+        "quote": "An atlas labels this the view from the pass node."
+      },
+      {
+        "ms": 6300,
+        "quote": "The highest sampled point along the path precedes the mapped pass node."
+      }
+    ]
+  },
+  {
+    "topic": "approaches",
+    "excerpt": "Routes from separate valleys merge before the ridge. Their observer positions and terrain profiles coincide throughout the tested segment.",
+    "question": "A reviewer counts agreement across routes as independent confirmation. What is actually being repeated?",
+    "readers": [
+      {
+        "ms": 6570,
+        "quote": "merge before the ridge"
+      },
+      {
+        "ms": 6781,
+        "quote": "Their observer positions and terrain profiles coincide throughout the tested segment."
+      }
+    ]
+  },
+  {
+    "topic": "endpoints",
+    "excerpt": "The targets are ground points on a lowland grid near a city. Terrain blocks every tested line from the descent sample.",
+    "question": "A caption rules out any view of the plain during the descent. Where does that generalization outrun the sample?",
+    "readers": [
+      {
+        "ms": 5752,
+        "quote": "A caption rules out any view of the plain during the descent"
+      },
+      {
+        "ms": 6499,
+        "quote": "Terrain blocks every tested line from the descent sample."
+      }
+    ]
+  },
+  {
+    "topic": "replication",
+    "excerpt": "Clear profiles cross suspect depressions. A replacement grid preserves some clear lines at fixed coordinates but may share source data.",
+    "question": "An editor says the repeat proves the depressions harmless. What alternative explanation remains open?",
+    "readers": [
+      {
+        "ms": 6554,
+        "quote": "may share source data"
+      },
+      {
+        "ms": 7013,
+        "quote": "may share source data."
+      }
+    ]
+  }
+]

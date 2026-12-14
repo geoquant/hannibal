@@ -34,6 +34,45 @@ class AtlasChecks(unittest.TestCase):
                 self.assertEqual(s['comparison'], [4,5] if traversette else [])
                 self.assertEqual(s['comparisonSuspect'], [])
 
+    def test_expedition(self):
+        pilot = data('visibility')
+        for route in pilot['routes'][:4]:
+            for s in route['samples']:
+                stem = f"views/{route['id']}-{s['km']}"
+                view = data(stem)
+                self.assertAlmostEqual(view['eye'],s['comparisonHeight']+1.7,delta=.2)
+                self.assertEqual(len(view['targets']),33)
+                self.assertEqual([n for n,t in enumerate(view['targets']) if t['clear']],s['comparison'])
+                for t in view['targets']:
+                    self.assertLess(abs(t['bearing']-view['centre']),90)
+                    self.assertEqual(t['clear'],t['obstruction']==0)
+                    self.assertEqual(len(t['section']),162)
+                    self.assertEqual([t['section'][n][0] for n in (0,-1)], [0,1])
+                self.assertEqual((ROOT/'data'/f'{stem}.webp').read_bytes()[8:12],b'WEBP')
+        self.assertLess(data('views/1-0')['targets'][12]['obstruction'],1)
+
+    def test_observer_sensitivity(self):
+        offsets = data('offsets')
+        self.assertEqual(len(offsets),25)
+        clear = {(o['east'],o['north']): o['clear'] for o in offsets}
+        self.assertEqual(len(clear),25)
+        self.assertEqual(clear[0,0],[4,5])
+        self.assertEqual(clear[-25,0],[])
+        self.assertEqual(sum(not row for row in clear.values()),10)
+        self.assertEqual(max(map(len,clear.values())),5)
+
+    def test_critique_quotes(self):
+        tasks = data('review')
+        self.assertEqual(len(tasks),4)
+        correct = 0
+        for case in tasks:
+            self.assertEqual(len(case['readers']),2)
+            for r in case['readers']:
+                self.assertEqual(set(r),{'ms','quote'})
+                self.assertTrue(r['quote'] in case['excerpt'] or r['quote'] in case['question'])
+                correct += r['quote'] in case['excerpt']
+        self.assertEqual(correct,6)
+
     def test_sources_and_trial(self):
         episodes, trial = data('passages'), data('trial')
         self.assertEqual(len(episodes), 7)

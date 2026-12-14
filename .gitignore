@@ -29,3 +29,16 @@
 !/data/passages.json
 !/data/relief.webp
 !/data/depth.png
+!/expedition.html
+!/expedition.js
+!/expedition.css
+!/expedition.jpg
+!/EXPEDITION.md
+!/panorama.py
+!/sensitivity.py
+!/data/review.json
+!/data/offsets.json
+!/data/views/
+/data/views/*
+!/data/views/[0-3]-[0-5].webp
+!/data/views/[0-3]-[0-5].json

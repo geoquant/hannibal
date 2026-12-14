@@ -158,7 +158,7 @@ select {
   text-overflow: ellipsis;
 }
 #numbers,
-#audit {
+#trial #audit {
   display: flex;
   justify-content: space-between;
   padding: 17px 0 22px;
@@ -239,6 +239,25 @@ select {
   background: repeating-linear-gradient(135deg, #a73a17 0 2px, #f7dac3 2px 4px);
 }
 .marks .clear {
+  background: var(--red);
+}
+#expedition {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  min-height: 44px;
+  color: var(--paper);
+  background: var(--ink);
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+#expedition span {
+  font-size: 21px;
+}
+#expedition:hover {
   background: var(--red);
 }
 #sightlines {
