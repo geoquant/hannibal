@@ -34,6 +34,43 @@ class AtlasChecks(unittest.TestCase):
                 self.assertEqual(s['comparison'], [4,5] if traversette else [])
                 self.assertEqual(s['comparisonSuspect'], [])
 
+    def test_camp_screen(self):
+        import hashlib
+        screen = data('camps')
+        follow = data('vicinity')
+        digest = hashlib.sha256((ROOT/'data/camps.json').read_bytes()).hexdigest()
+        self.assertEqual(follow['sha256'],digest)
+        self.assertEqual(screen['stats']['cells'],32640000)
+        sites = screen['sites']
+        self.assertEqual(len(sites),4286)
+        for s in sites:
+            self.assertEqual(s['cells'],sum(length for x,y,length in s['spans']))
+            self.assertTrue(any(y==s['y'] and x<=s['x']<x+length for x,y,length in s['spans']))
+            self.assertEqual(s['clear'],sorted(set(s['clear']) & set(range(33))))
+        area = [i for i,s in enumerate(sites) if 900*s['cells']>=200000]
+        self.assertEqual(len(area),299)
+        saddle = [i for i in area if sites[i]['saddle']>=100]
+        self.assertEqual([str(i) for i in saddle],list(follow['sites']))
+        self.assertEqual(len(saddle),4)
+        self.assertEqual(sum(bool(sites[i]['clear']) for i in saddle),0)
+        self.assertEqual(sum(bool(sites[i]['clear']) for i in area),1)
+        self.assertEqual(sum(len(s['clear']) for s in follow['sites'].values()),0)
+        self.assertEqual(sum(s['tested'] for s in follow['sites'].values()),1540)
+
+    def test_camp_reader_evidence(self):
+        texts=[]
+        for filename,first,last in [('pg44125.txt',9922,9927),('pg10907.txt',6386,6394)]:
+            raw=source(next(s for s in SOURCES if s['file']==filename)).read_bytes().decode('utf-8-sig')
+            texts.append('\r\n'.join(raw.splitlines()[first-1:last]))
+        readings=data('camp-readings')
+        self.assertEqual(len(readings),6)
+        for r in readings:
+            self.assertEqual(set(r),{'reader','topic','answer','quote','exact','ms'})
+            self.assertEqual(r['answer'],'yes' if r['topic']=='duration' else 'unstated')
+            self.assertEqual(r['exact'],any(r['quote'] in t for t in texts))
+            self.assertTrue(any(' '.join(r['quote'].split()) in ' '.join(t.split()) for t in texts))
+        self.assertEqual(sum(r['exact'] for r in readings),4)
+
     def test_expedition(self):
         pilot = data('visibility')
         for route in pilot['routes'][:4]:

@@ -241,6 +241,23 @@ select {
 .marks .clear {
   background: var(--red);
 }
+.camp-link {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  align-items: center;
+  padding: 0 16px;
+  min-height: 44px;
+  margin-bottom: 7px;
+  border-radius: 4px;
+  color: var(--paper);
+  background: var(--red);
+  text-decoration: none;
+}
+.camp-link:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
 #expedition {
   display: flex;
   justify-content: space-between;

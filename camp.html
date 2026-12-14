@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101b1a" />
+    <title>Two nights in the Alps · Hannibal</title>
+    <link rel="stylesheet" href="camp.css" />
+    <script type="module" src="camp.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"
+        ><svg width="39" height="31" viewBox="0 0 56 37" aria-hidden="true">
+          <path
+            d="M2 32 18 8l6 8L32 3l21 29H2Zm12 0L28 10m-8 22 11-17 12 17M26 32l6-9 6 9"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >Hannibal</a
+      ><span class="edition">Western Alps &nbsp; / &nbsp; 218 BCE</span>
+      <nav>
+        <a href="./">Atlas</a><a href="expedition.html">Expedition</a
+        ><button id="notes">Evidence ↗</button>
+      </nav>
+    </header>
+    <main>
+      <section id="viewport" aria-label="Interactive terrain">
+        <canvas
+          id="terrain"
+          tabindex="0"
+          aria-label="Orbit terrain with arrow keys and zoom with plus and minus. Highlighted areas are model patches."
+        ></canvas>
+        <div id="film"></div>
+        <div id="location">
+          <span id="tag"></span>
+          <div id="coords"></div>
+        </div>
+        <div id="tools">
+          <button id="closer" aria-label="Zoom in">+</button
+          ><button id="further" aria-label="Zoom out">−</button
+          ><button id="north" title="Top down" aria-label="Switch to overhead view">↑</button
+          ><button id="reset" title="Reset view" aria-label="Reset camera">⟲</button>
+        </div>
+        <div id="mapBox">
+          <canvas
+            id="map"
+            width="480"
+            height="680"
+            aria-label="Overview of matching patches. Use previous or next to visit each match."
+          ></canvas
+          ><button id="reveal" aria-pressed="false">Reveal routes</button>
+        </div>
+        <div id="routeNote" hidden></div>
+        <div id="status" role="status">Preparing the terrain…</div>
+        <div class="strip">
+          <button id="prev" aria-label="Previous patch">←</button>
+          <div>
+            <span class="small" id="step"></span>
+            <div id="summary"></div>
+          </div>
+          <button id="next" aria-label="Next patch">→</button>
+        </div>
+        <div id="hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom</div>
+        <div id="surface">
+          <button id="lines" aria-pressed="false">Contours</button
+          ><button id="vertical" aria-pressed="true">Height ×1.35</button>
+        </div>
+      </section>
+      <aside>
+        <span class="small accent">Field investigation &nbsp; 02</span>
+        <h1>Two nights <br />in the Alps</h1>
+        <p>
+          On the ninth day, Hannibal’s army made camp. Where was there room? Start with the ground,
+          not the proposed routes.
+        </p>
+        <div class="counter" aria-live="polite">
+          <div><strong id="count">—</strong> <span id="denom"></span></div>
+          <span class="small">Patches left</span>
+        </div>
+        <div class="control">
+          <label for="area">Minimum area</label><output id="areaText" for="area"></output>
+        </div>
+        <input type="range" id="area" min="3" max="90" value="20" />
+        <div class="terms" id="people"></div>
+        <div class="control">
+          <label for="relief">Saddle shape</label><output for="relief" id="reliefText"></output>
+        </div>
+        <input type="range" min="0" max="4" step="1" id="relief" value="2" />
+        <div class="terms">Two sides rise, two fall, 2 km away.</div>
+        <label class="toggle"><input id="water" type="checkbox" />Mapped water within 1 km</label>
+        <label class="toggle"><input id="view" type="checkbox" />View of the plain from camp</label>
+        <p id="conclusion"></p>
+        <button id="defaults">Reset assumptions</button>
+        <button id="method">How we searched →</button>
+      </aside>
+    </main>
+    <dialog id="evidence">
+      <button id="close" aria-label="Close evidence">×</button
+      ><span class="small accent">Research notebook</span>
+      <h2>What the texts leave open</h2>
+      <p>
+        Polybius 3.53 and Livy 21.35 describe a two-day camp. Neither gives a surveyed height, a
+        footprint or a water supply. Their agreement may reflect shared sources. The viewpoint may
+        have been elsewhere.
+      </p>
+      <h3>From 32.64 million cells to four patches</h3>
+      <p id="funnel"></p>
+      <p>
+        With a minimum of 20 ha, 299 patches remain. Of these, four meet the default saddle test.
+        None has a clear line to a sampled point. Among the other 295, just one does. A separate
+        search at 385 positions within 1 km of each of the four centres found no clear line either.
+      </p>
+      <p>
+        <b>Try it:</b> require a view, then slide saddle shape to Off. The single remaining patch
+        passes the visibility test without resembling a pass. The filters are experiments, not facts
+        about the army.
+      </p>
+      <h3>Why this isn’t an identification</h3>
+      <p>
+        Area is gross connected surface, not a guarantee of usable space. WorldCover water can
+        include modern reservoirs and miss springs. The sightline test uses 33 ground locations near
+        Turin, not the entire plain. The map shows modelled paths only after you reveal them. The
+        terrain display uses a coarser mesh than the search.
+      </p>
+      <h3>Six blind readings</h3>
+      <p>
+        Two models independently answered three questions using just the camp excerpts. All agreed
+        on the answers. Two failed exact quotation checks because they replaced line breaks with
+        spaces. The terrain tests use no generated values.
+      </p>
+      <div id="readings"></div>
+      <p>
+        <a href="https://github.com/geoquant/hannibal/blob/main/CAMP-PROTOCOL.md"
+          >Search protocol and reproduction ↗</a
+        >
+        · <a href="https://github.com/geoquant/hannibal/blob/main/CAMP-TEXTS.md">Source notes ↗</a>
+      </p>
+      <footer>
+        Relief and analysis produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus
+        Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA;
+        all rights reserved. © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel
+        data (2021) processed by ESA WorldCover consortium. Adapted land masks:
+        <a href="https://doi.org/10.5281/zenodo.7254221">Zanaga et al.</a> Paths adapted from
+        <a href="https://doi.org/10.5281/zenodo.20622647">E. Berti</a>. Both
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </footer>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "worldcover/ESA_WorldCover_10m_2021_v200_N42E006_Map.tif",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E006_Map.tif",
+    "sha256": "a96ec5d86f42920bdd29ac8b6214388c2df1e3229b9efb8c283bcd44480c8c20"
+  },
+  {
+    "file": "worldcover/ESA_WorldCover_10m_2021_v200_N45E006_Map.tif",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E006_Map.tif",
+    "sha256": "9d4d371430b1aaec777228df59616cb503a9b62fe192c1de855036c43b07e75d"
+  }
+]

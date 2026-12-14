@@ -95,6 +95,7 @@ if __name__ == '__main__':
     cli.add_argument('command', choices=['fetch','verify','read','profiles'])
     cli.add_argument('--terrain', action='store_true', help='include the 272 MB archive when fetching or verifying')
     cli.add_argument('--compare', action='store_true', help='include four Copernicus tiles (~170 MB)')
+    cli.add_argument('--cover', action='store_true', help='include ESA WorldCover 2021 land cover tiles (~158 MB)')
     args = cli.parse_args()
     if args.command == 'profiles':
         elevation_profiles()
@@ -102,6 +103,7 @@ if __name__ == '__main__':
         read_accounts()
     else:
         tiles = json.loads((ROOT/'copernicus.json').read_text()) if args.compare else []
-        for entry in SOURCES + tiles:
+        cover = json.loads((ROOT/'worldcover.json').read_text()) if args.cover else []
+        for entry in SOURCES + tiles + cover:
             if args.terrain or not entry['file'].endswith('.zip'):
                 print('Verified:', source(entry, args.command == 'fetch').name)

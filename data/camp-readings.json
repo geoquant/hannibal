@@ -1,0 +1,50 @@
+[
+  {
+    "topic": "duration",
+    "reader": "A",
+    "answer": "yes",
+    "quote": "For two days they remained encamped on the summit",
+    "exact": false,
+    "ms": 3835
+  },
+  {
+    "topic": "duration",
+    "reader": "B",
+    "answer": "yes",
+    "quote": "and there he encamped for two days,",
+    "exact": true,
+    "ms": 6712
+  },
+  {
+    "topic": "size or water",
+    "reader": "A",
+    "answer": "unstated",
+    "quote": "they remained encamped on the summit",
+    "exact": true,
+    "ms": 4292
+  },
+  {
+    "topic": "size or water",
+    "reader": "B",
+    "answer": "unstated",
+    "quote": "there he encamped",
+    "exact": true,
+    "ms": 5975
+  },
+  {
+    "topic": "exact altitude",
+    "reader": "A",
+    "answer": "unstated",
+    "quote": "they came to a summit of the Alps",
+    "exact": false,
+    "ms": 2917
+  },
+  {
+    "topic": "exact altitude",
+    "reader": "B",
+    "answer": "unstated",
+    "quote": "encamped on the summit",
+    "exact": true,
+    "ms": 9994
+  }
+]

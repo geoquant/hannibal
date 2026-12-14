@@ -1,0 +1,562 @@
+:root {
+  color-scheme: dark;
+  --ink: #fbf4df;
+  --gold: #ffbe62;
+  --base: #111c1b;
+  --text: #bbc6ba;
+  --border: #34413e;
+  --serif: Georgia, serif;
+  background: var(--base);
+  font:
+    15px "Helvetica Neue",
+    Arial,
+    sans-serif;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button,
+a,
+input {
+  cursor: pointer;
+  accent-color: var(--gold);
+}
+button,
+a {
+  color: inherit;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  touch-action: manipulation;
+}
+button:hover,
+a:hover {
+  color: var(--gold);
+}
+button:disabled {
+  opacity: 0.43;
+  cursor: default;
+}
+button:focus-visible,
+input:focus-visible,
+a:focus-visible,
+canvas:focus-visible {
+  outline: 3px solid #93d3ff;
+  outline-offset: 2px;
+}
+header,
+.brand,
+nav,
+.control,
+.counter,
+.strip,
+.toggle,
+#surface {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 64px;
+  padding: 0 28px;
+  gap: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.brand {
+  gap: 10px;
+  font: 29px var(--serif);
+  letter-spacing: -1px;
+}
+.brand svg,
+.accent,
+output,
+dialog a,
+#method {
+  color: var(--gold);
+}
+.edition,
+.small {
+  font-size: 10.5px;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.edition {
+  color: var(--text);
+  border-left: 1px solid var(--border);
+  padding: 4px 22px;
+}
+nav {
+  margin-left: auto;
+  gap: 26px;
+  font-size: 14px;
+}
+main {
+  display: grid;
+  grid-template-columns: clamp(320px, 26vw, 380px) minmax(0, 1fr);
+  height: calc(100dvh - 64px);
+  min-height: 500px;
+}
+aside {
+  grid-area: 1/1;
+  overflow-y: auto;
+  padding: clamp(22px, 2.2vw, 38px);
+  scrollbar-width: thin;
+}
+h1,
+h2 {
+  font: normal clamp(41px, 3.5vw, 59px)/0.98 var(--serif);
+  letter-spacing: -0.045em;
+  margin: 18px 0 14px;
+}
+p {
+  line-height: 1.5;
+  color: var(--text);
+  text-wrap: pretty;
+  font-size: 14px;
+}
+.counter,
+.control {
+  justify-content: space-between;
+}
+.counter {
+  align-items: baseline;
+  margin: 21px 0 24px;
+  border-block: 1px solid var(--border);
+  padding: 11px 0;
+}
+.counter strong {
+  font: 36px var(--serif);
+  color: var(--gold);
+}
+#denom {
+  color: var(--text);
+  font-size: 14px;
+}
+.control {
+  font-size: 15px;
+}
+input[type="range"] {
+  width: 100%;
+  margin: 5px 0;
+  display: block;
+  height: 21px;
+}
+.terms {
+  color: #aab8ad;
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+.toggle {
+  gap: 11px;
+  min-height: 42px;
+  cursor: pointer;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+.toggle input {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+}
+#conclusion {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-bottom: 13px;
+}
+#defaults,
+#method {
+  font-size: 13px;
+  padding: 10px 0;
+}
+#method {
+  display: block;
+}
+#viewport {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(#8cacae, #edd7ad 28%, #7d8d7d 48%, #31453f);
+  grid-area: 1/2;
+}
+#terrain,
+#film {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#terrain {
+  cursor: grab;
+  touch-action: none;
+  outline-offset: -4px;
+}
+#terrain:active {
+  cursor: grabbing;
+}
+#film {
+  background: linear-gradient(180deg, #081c2285, transparent 24%, transparent 55%, #091719bc);
+  pointer-events: none;
+}
+#location,
+#hint,
+#surface,
+#tools,
+#mapBox,
+#routeNote,
+.strip,
+#status {
+  position: absolute;
+}
+#location {
+  top: 27px;
+  left: 27px;
+  text-shadow: 0 1px 3px #061818;
+}
+#tag {
+  font: 26px var(--serif);
+  letter-spacing: -0.5px;
+}
+#coords {
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+}
+#tools,
+#mapBox,
+#routeNote,
+#surface,
+.strip,
+#status {
+  background: #0d1d1ce8;
+  box-shadow: 0 2px 9px #08151435;
+  border: 1px solid #ffffff25;
+  border-radius: 6px;
+}
+#mapBox {
+  top: 22px;
+  right: 22px;
+  padding: 5px;
+}
+#map {
+  display: block;
+  width: 136px;
+  height: auto;
+  cursor: crosshair;
+}
+#reveal {
+  width: 100%;
+  height: 32px;
+  font-size: 13px;
+}
+#routeNote {
+  right: 22px;
+  top: 269px;
+  padding: 9px 12px;
+  font-size: 12px;
+  max-width: 220px;
+  line-height: 1.44;
+}
+#tools {
+  right: 22px;
+  bottom: 81px;
+  display: grid;
+}
+#tools button {
+  width: 39px;
+  height: 40px;
+  font-size: 22px;
+}
+#tools button + button,
+#surface button + button {
+  border-top: 1px solid #ffffff25;
+}
+#surface {
+  right: 22px;
+  bottom: 23px;
+  font-size: 13px;
+}
+#surface button {
+  padding: 11px;
+}
+#surface button + button {
+  border-top: 0;
+  border-left: 1px solid #ffffff25;
+}
+[aria-pressed="true"] {
+  color: var(--gold);
+}
+#hint {
+  bottom: 31px;
+  left: 22px;
+  font-size: 13px;
+  text-shadow: 0 1px 6px #000;
+}
+.strip {
+  bottom: 82px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  gap: 17px;
+  min-height: 77px;
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.strip button {
+  font-size: 25px;
+  width: 42px;
+  height: 52px;
+}
+.strip .small {
+  color: var(--gold);
+}
+#summary {
+  font: 18px var(--serif);
+  margin-top: 5px;
+}
+#status {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 15px;
+  text-align: center;
+}
+dialog {
+  color: var(--ink);
+  background: #14211f;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px;
+  width: min(92vw, 640px);
+  max-height: 86dvh;
+}
+dialog::backdrop {
+  background: #051410a8;
+}
+dialog p {
+  font-size: 16px;
+  margin: 14px 0;
+}
+dialog h2 {
+  font-size: 39px;
+}
+h3 {
+  font: 24px var(--serif);
+  margin: 28px 0 6px;
+}
+#close {
+  float: right;
+  font-size: 32px;
+  width: 40px;
+  line-height: 1;
+}
+footer,
+#readings {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text);
+}
+#readings div {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+#readings q {
+  display: block;
+  color: var(--ink);
+  font: 16px var(--serif);
+}
+dialog a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+footer {
+  margin-top: 24px;
+}
+#viewport.flat {
+  background: #0e1a17;
+}
+#viewport.flat #terrain {
+  display: none;
+}
+#viewport.flat #mapBox {
+  inset: 0;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  z-index: -1;
+}
+#viewport.flat #map {
+  height: calc(100% - 32px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+#viewport.flat #tools,
+#viewport.flat #surface {
+  display: none;
+}
+#viewport.flat #film {
+  display: none;
+}
+@media (max-width: 1050px) {
+  .edition,
+  #hint {
+    display: none;
+  }
+  #map {
+    width: 105px;
+  }
+  #routeNote {
+    top: 222px;
+  }
+  .strip {
+    gap: 6px;
+  }
+  #summary {
+    font-size: 16px;
+  }
+}
+@media (max-width: 810px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  header {
+    height: 54px;
+    padding: 0 13px;
+    gap: 9px;
+  }
+  .brand {
+    font-size: 24px;
+    gap: 4px;
+  }
+  .brand svg {
+    width: 29px;
+  }
+  nav {
+    gap: 15px;
+    font-size: 13px;
+  }
+  #viewport {
+    height: 53svh;
+    min-height: 385px;
+  }
+  #mapBox {
+    right: 10px;
+    top: 12px;
+  }
+  #map {
+    width: 78px;
+  }
+  #routeNote {
+    right: 10px;
+    top: 170px;
+    max-width: 170px;
+  }
+  #location {
+    top: 15px;
+    left: 14px;
+  }
+  #tag {
+    font-size: 22px;
+  }
+  #coords {
+    font-size: 11px;
+    max-width: 184px;
+    line-height: 1.6;
+  }
+  #reveal {
+    font-size: 11px;
+    height: 29px;
+  }
+  .strip {
+    bottom: 12px;
+    left: 50%;
+    min-height: 62px;
+    max-width: 99%;
+    padding: 0 3px;
+  }
+  #summary {
+    font-size: 15px;
+  }
+  #tools {
+    bottom: 84px;
+    right: 10px;
+  }
+  #tools button {
+    width: 35px;
+    height: 36px;
+  }
+  #surface {
+    bottom: 84px;
+    left: 11px;
+    right: auto;
+  }
+  #surface button {
+    padding: 9px;
+    font-size: 12px;
+  }
+  aside {
+    padding: 21px;
+    overflow: visible;
+  }
+  h1 {
+    font-size: 35px;
+    margin: 10px 0;
+  }
+  h1 br {
+    display: none;
+  }
+  h1 br:after {
+    content: " ";
+  }
+  #status {
+    min-width: 200px;
+  }
+  dialog {
+    padding: 21px;
+  }
+  .counter {
+    margin: 15px 0;
+  }
+  .terms {
+    margin-bottom: 16px;
+  }
+  input[type="range"] {
+    height: 30px;
+  }
+}
+@media (max-width: 460px) {
+  .brand svg {
+    display: none;
+  }
+  nav {
+    gap: 10px;
+    font-size: 12px;
+  }
+  header {
+    padding: 0 10px;
+  }
+  .strip button {
+    width: 32px;
+  }
+  #routeNote {
+    right: 107px;
+    top: 12px;
+  }
+  #viewport:has(#reveal[aria-pressed="true"]) #location {
+    display: none;
+  }
+}

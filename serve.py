@@ -4,12 +4,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 FILES = {name: mime for mime, names in {
-    'text/html; charset=utf-8': ['index.html', 'expedition.html'],
-    'text/css': ['atlas.css', 'expedition.css'],
-    'text/javascript': ['atlas.js', 'expedition.js'],
-    'image/webp': ['data/relief.webp'] + [f'data/views/{p}-{s}.webp' for p in range(4) for s in range(6)],
-    'image/png': ['data/depth.png'],
-    'application/json': ['data/' + name + '.json' for name in ('routes', 'passages', 'trial', 'visibility', 'offsets', 'review')]
+    'text/html; charset=utf-8': ['index.html', 'expedition.html', 'camp.html'],
+    'text/css': ['atlas.css', 'expedition.css', 'camp.css'],
+    'text/javascript': ['atlas.js', 'expedition.js', 'camp.js', 'mountain.js'],
+    'image/webp': ['data/relief.webp', 'data/highlands.webp'] + [f'data/views/{p}-{s}.webp' for p in range(4) for s in range(6)],
+    'image/png': ['data/depth.png', 'data/alpine-grid.png'],
+    'application/json': ['data/' + name + '.json' for name in ('routes', 'passages', 'trial', 'visibility', 'offsets', 'review', 'camps', 'vicinity', 'camp-readings')]
                         + [f'data/views/{p}-{s}.json' for p in range(4) for s in range(6)],
 }.items() for name in names}
 
